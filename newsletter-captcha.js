@@ -8,7 +8,7 @@
   response.type = 'hidden';
   response.name = 'g-recaptcha-response';
   form.append(response);
-  const copy = {fr:'Veuillez valider la vérification antirobot. Si elle ne se charge pas, actualisez la page.',en:'Please complete the anti-bot check. If it does not load, refresh the page.',es:'Completa la verificación antirrobot. Si no carga, actualiza la página.',de:'Bitte bestätigen Sie die Sicherheitsprüfung. Falls sie nicht lädt, aktualisieren Sie die Seite.',it:'Completa la verifica antirobot. Se non si carica, aggiorna la pagina.',pt:'Conclua a verificação antirrobô. Se não carregar, atualize a página.',ja:'ロボットではないことを確認してください。表示されない場合はページを再読み込みしてください。',ko:'자동 입력 방지 확인을 완료해 주세요. 로드되지 않으면 페이지를 새로고침해 주세요.',zh:'请完成人机验证。如果未加载，请刷新页面。'};
+  const copy = {fr:'Veuillez valider la vérification antirobot. Si elle ne se charge pas, actualisez la page.',en:'Please complete the anti-bot check. If it does not load, refresh the page.',es:'Complete la verificación antirrobot. Si no se carga, actualice la página.',de:'Bitte bestätigen Sie die Sicherheitsprüfung. Falls sie nicht lädt, aktualisieren Sie die Seite.',it:'Completi la verifica antirobot. Se non si carica, aggiorni la pagina.',pt:'Conclua a verificação de segurança. Se não carregar, atualize a página.',ja:'ロボットではないことを確認してください。表示されない場合はページを再読み込みしてください。',ko:'자동 입력 방지 확인을 완료해 주세요. 로드되지 않으면 페이지를 새로고침해 주세요.',zh:'请完成人机验证。如果未加载，请刷新页面。'};
   let widget, loading = false, requested = false;
   const dialog = form.closest("dialog");
   let challengeTimeout;

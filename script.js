@@ -17,7 +17,7 @@ if (mainContent) {
     de: "Zum Inhalt", it: "Vai al contenuto", pt: "Ir para o conteúdo",
     ja: "本文へ移動", ko: "본문으로 이동", zh: "跳至正文"
   });
-  skipLink.textContent = skipLink.dataset.fr;
+  skipLink.textContent = skipLink.dataset[document.documentElement.lang] || skipLink.dataset.fr;
   document.body.prepend(skipLink);
 }
 const revealObserver = "IntersectionObserver" in window ? new IntersectionObserver(
@@ -222,7 +222,7 @@ const phoneRegionDisplayNames = {
   zh: { US_CA: "美国 / 加拿大" }
 };
 const receiptLanguage = location.hash === "#inscription-confirmee" ? new URLSearchParams(location.search).get("lang") : null;
-let currentLanguage = ["fr","en","es","de","it","pt","ja","ko","zh"].includes(receiptLanguage) ? receiptLanguage : savedLanguage || "fr";
+let currentLanguage = document.documentElement.lang || "fr";
 let languageCustomButton;
 let languageCustomOptions = [];
 let languageCustomLabel;
@@ -407,6 +407,14 @@ function renderBalancedAboutCopy(element, language) {
 
 function setLanguage(language) {
   if (!supportedLanguages.includes(language)) language = "fr";
+  if (document.documentElement.dataset.localized && language !== document.documentElement.lang) {
+    const file = document.documentElement.dataset.page || "index.html";
+    const target = new URL((language === "fr" ? "/" : `/${language}/`) + (file === "index.html" ? "" : file), location.origin);
+    target.hash = location.hash;
+    languageStorage.set("levchin-language", language);
+    location.assign(target.href);
+    return;
+  }
   currentLanguage = language;
   document.documentElement.lang = language;
   languageStorage.set("levchin-language", language);
@@ -472,7 +480,7 @@ function dismissLanguageSuggestion() {
 function maybeOfferLanguageSuggestion() {
   const preferredLanguage = getPreferredBrowserLanguage();
 
-  if (savedLanguage || dismissedLanguageSuggestion === "true" || !preferredLanguage || preferredLanguage === "fr") {
+  if (currentLanguage !== "fr" || savedLanguage || dismissedLanguageSuggestion === "true" || !preferredLanguage || preferredLanguage === "fr") {
     return;
   }
 
@@ -900,7 +908,7 @@ if (newsletterForm) {
       fr: "L’envoi n’a pas pu être confirmé. Vérifiez votre adresse et votre connexion, puis réessayez.",
       en: "Submission could not be confirmed. Check your email address and connection, then try again.",
       es: "No se pudo confirmar el envío. Compruebe su dirección y conexión e inténtelo de nuevo.",
-      it: "Non è stato possibile confermare l’invio. Verifica l’indirizzo e la connessione e riprova.",
+      it: "Non è stato possibile confermare l’invio. Verifichi l’indirizzo email e la connessione, quindi riprovi.",
       de: "Der Versand konnte nicht bestätigt werden. Prüfen Sie Adresse und Verbindung und versuchen Sie es erneut.",
       pt: "Não foi possível confirmar o envio. Verifique o endereço e a ligação e tente novamente.",
       ja: "送信を確認できませんでした。メールアドレスと接続を確認して再度お試しください。",
@@ -998,7 +1006,7 @@ if (contactForm) {
       fr: "Veuillez renseigner ce champ obligatoire.",
       en: "Please complete this required field.",
       es: "Complete este campo obligatorio.",
-      it: "Compila questo campo obbligatorio.",
+      it: "Compili questo campo obbligatorio.",
       ja: "この必須項目を入力してください。",
       zh: "请填写此必填字段。",
       de: "Bitte füllen Sie dieses Pflichtfeld aus.",
@@ -1009,7 +1017,7 @@ if (contactForm) {
       fr: "Veuillez sélectionner un sujet.",
       en: "Please select a subject.",
       es: "Seleccione un asunto.",
-      it: "Seleziona un argomento.",
+      it: "Selezioni un argomento.",
       ja: "件名を選択してください。",
       zh: "请选择主题。",
       de: "Bitte wählen Sie ein Thema aus.",
@@ -1019,8 +1027,8 @@ if (contactForm) {
     email: {
       fr: "Veuillez entrer une adresse email valide.",
       en: "Please enter a valid email address.",
-      es: "Introduzca una dirección de correo válida.",
-      it: "Inserisci un indirizzo email valido.",
+      es: "Introduzca una dirección de correo electrónico válida.",
+      it: "Inserisca un indirizzo email valido.",
       ja: "有効なメールアドレスを入力してください。",
       zh: "请输入有效的电子邮箱地址。",
       de: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
@@ -1031,7 +1039,7 @@ if (contactForm) {
       fr: "Veuillez entrer un numéro de téléphone valide.",
       en: "Please enter a valid phone number.",
       es: "Introduzca un número de teléfono válido.",
-      it: "Inserisci un numero di telefono valido.",
+      it: "Inserisca un numero di telefono valido.",
       ja: "有効な電話番号を入力してください。",
       zh: "请输入有效的电话号码。",
       de: "Bitte geben Sie eine gültige Telefonnummer ein.",
@@ -1042,7 +1050,7 @@ if (contactForm) {
       fr: "Votre message ne peut pas dépasser 500 caractères.",
       en: "Your message cannot exceed 500 characters.",
       es: "Su mensaje no puede superar los 500 caracteres.",
-      it: "Il tuo messaggio non può superare i 500 caratteri.",
+      it: "Il suo messaggio non può superare i 500 caratteri.",
       ja: "メッセージは500文字以内で入力してください。",
       zh: "您的留言不能超过 500 个字符。",
       de: "Ihre Nachricht darf 500 Zeichen nicht überschreiten.",
@@ -1053,7 +1061,7 @@ if (contactForm) {
       fr: "Certains champs obligatoires sont manquants ou incomplets. Vérifiez les champs en rouge avant d’envoyer votre message.",
       en: "Some required fields are missing or incomplete. Check the fields in red before sending your message.",
       es: "Algunos campos obligatorios faltan o están incompletos. Revise los campos en rojo antes de enviar su mensaje.",
-      it: "Alcuni campi obbligatori mancano o sono incompleti. Controlla i campi in rosso prima di inviare il tuo messaggio.",
+      it: "Alcuni campi obbligatori non sono compilati o sono incompleti. Controlli i campi evidenziati in rosso prima di inviare il messaggio.",
       ja: "必須項目の一部が未入力、または不完全です。送信前に赤く表示された項目をご確認ください。",
       zh: "部分必填字段缺失或不完整。请先检查红色标出的字段，再发送您的留言。",
       de: "Einige Pflichtfelder fehlen oder sind unvollständig. Prüfen Sie die rot markierten Felder, bevor Sie Ihre Nachricht senden.",

@@ -1,0 +1,47 @@
+{
+  "fr": {
+    "locale": "fr_FR",
+    "titles": ["Maison de création", "Notre histoire", "Contact", "Mentions légales", "Politique de confidentialité", "Newsletter", "Page introuvable"],
+    "descriptions": ["LEVCHIN est une maison française de création dont l’univers s’étend au design, à la mode, aux accessoires et aux objets de décoration.", "Découvrez les origines de LEVCHIN, la rencontre de ses fondateurs et la vision créative qui accompagne la préparation de sa première collection.", "Contactez la maison LEVCHIN pour un renseignement, une proposition de collaboration ou une demande professionnelle.", "Consultez les informations relatives à l’édition, à l’hébergement et à l’utilisation du site officiel de LEVCHIN.", "Découvrez comment LEVCHIN traite les données personnelles liées aux demandes de contact et à la newsletter, et comment exercer vos droits.", "Retrouvez la confirmation de votre inscription à la newsletter LEVCHIN.", "La page demandée est introuvable. Retrouvez la maison LEVCHIN depuis l’accueil."]
+  },
+  "en": {
+    "locale": "en_GB",
+    "titles": ["Creative house", "Our story", "Contact", "Legal notice", "Privacy policy", "Newsletter", "Page not found"],
+    "descriptions": ["LEVCHIN is a French creative house working across design, fashion, accessories and decorative objects.", "Discover the origins of LEVCHIN, its founders and the creative vision behind its first collection, currently in preparation.", "Contact LEVCHIN for information, collaboration proposals or professional enquiries.", "Information about the publisher, hosting and use of the official LEVCHIN website.", "Learn how LEVCHIN handles personal data from contact enquiries and newsletter subscriptions, and how to exercise your rights.", "Confirmation of your subscription to the LEVCHIN newsletter.", "The requested page could not be found. Return to the LEVCHIN homepage."]
+  },
+  "es": {
+    "locale": "es_ES",
+    "titles": ["Casa de creación", "Nuestra historia", "Contacto", "Aviso legal", "Política de privacidad", "Boletín de noticias", "Página no encontrada"],
+    "descriptions": ["LEVCHIN es una casa francesa de creación cuyo universo abarca el diseño, la moda, los accesorios y los objetos de decoración.", "Descubra los orígenes de LEVCHIN, sus fundadores y la visión creativa que guía su primera colección, actualmente en preparación.", "Contacte con LEVCHIN para solicitar información, proponer una colaboración o realizar una consulta profesional.", "Información sobre la edición, el alojamiento y el uso del sitio web oficial de LEVCHIN.", "Conozca cómo trata LEVCHIN los datos personales de las consultas y las suscripciones al boletín, y cómo ejercer sus derechos.", "Confirmación de su suscripción al boletín de noticias de LEVCHIN.", "No se ha encontrado la página solicitada. Vuelva a la página de inicio de LEVCHIN."]
+  },
+  "de": {
+    "locale": "de_DE",
+    "titles": ["Französisches Haus für Gestaltung", "Unsere Geschichte", "Kontakt", "Rechtliche Hinweise", "Datenschutzerklärung", "Newsletter", "Seite nicht gefunden"],
+    "descriptions": ["LEVCHIN ist ein französisches Haus für Gestaltung, dessen kreatives Spektrum Design, Mode, Accessoires und dekorative Objekte umfasst.", "Entdecken Sie die Ursprünge von LEVCHIN, seine Gründer und die kreative Vision hinter der ersten Kollektion, die derzeit entsteht.", "Kontaktieren Sie LEVCHIN für Auskünfte, Kooperationsvorschläge oder geschäftliche Anfragen.", "Informationen zum Herausgeber, zum Hosting und zur Nutzung der offiziellen Website von LEVCHIN.", "Erfahren Sie, wie LEVCHIN personenbezogene Daten aus Kontaktanfragen und Newsletter-Anmeldungen verarbeitet und wie Sie Ihre Rechte ausüben können.", "Bestätigung Ihrer Anmeldung zum Newsletter von LEVCHIN.", "Die angeforderte Seite wurde nicht gefunden. Kehren Sie zur Startseite von LEVCHIN zurück."]
+  },
+  "it": {
+    "locale": "it_IT",
+    "titles": ["Maison creativa", "La nostra storia", "Contatti", "Note legali", "Informativa sulla privacy", "Newsletter", "Pagina non trovata"],
+    "descriptions": ["LEVCHIN è una maison francese il cui universo creativo spazia dal design alla moda, dagli accessori agli oggetti decorativi.", "Scopra le origini di LEVCHIN, i suoi fondatori e la visione creativa alla base della prima collezione, attualmente in preparazione.", "Contatti LEVCHIN per informazioni, proposte di collaborazione o richieste professionali.", "Informazioni sull’editore, sull’hosting e sull’utilizzo del sito ufficiale di LEVCHIN.", "Scopra come LEVCHIN tratta i dati personali delle richieste di contatto e delle iscrizioni alla newsletter e come esercitare i Suoi diritti.", "Conferma della Sua iscrizione alla newsletter LEVCHIN.", "La pagina richiesta non è stata trovata. Torni alla pagina iniziale di LEVCHIN."]
+  },
+  "pt": {
+    "locale": "pt_PT",
+    "titles": ["Casa de criação", "A nossa história", "Contacto", "Aviso legal", "Política de privacidade", "Newsletter", "Página não encontrada"],
+    "descriptions": ["A LEVCHIN é uma casa francesa de criação cujo universo abrange o design, a moda, os acessórios e os objetos de decoração.", "Conheça as origens da LEVCHIN, os seus fundadores e a visão criativa que orienta a primeira coleção, atualmente em preparação.", "Contacte a LEVCHIN para obter informações, propor uma colaboração ou apresentar um pedido profissional.", "Informações sobre a edição, o alojamento e a utilização do site oficial da LEVCHIN.", "Saiba como a LEVCHIN trata os dados pessoais dos pedidos de contacto e das subscrições da newsletter e como exercer os seus direitos.", "Confirmação da sua subscrição da newsletter LEVCHIN.", "A página solicitada não foi encontrada. Volte à página inicial da LEVCHIN."]
+  },
+  "ja": {
+    "locale": "ja_JP",
+    "titles": ["フランスのクリエイティブメゾン", "メゾンの歩み", "お問い合わせ", "法的情報", "プライバシーポリシー", "ニュースレター", "ページが見つかりません"],
+    "descriptions": ["LEVCHINは、デザイン、ファッション、アクセサリー、インテリアオブジェへと創作の世界を広げるフランスのメゾンです。", "LEVCHINの原点と創設者たち、そして現在準備を進めているファーストコレクションに込めた創作のビジョンをご紹介します。", "LEVCHINに関するご質問、協業のご提案、お仕事のご相談はこちらからお問い合わせください。", "LEVCHIN公式サイトの運営者、ホスティングおよびご利用に関する情報をご案内します。", "お問い合わせやニュースレター登録に伴う個人データの取り扱いと、ご自身の権利の行使方法についてご案内します。", "LEVCHINニュースレターへのご登録を確認するページです。", "お探しのページが見つかりません。LEVCHINのホームページへお戻りください。"]
+  },
+  "ko": {
+    "locale": "ko_KR",
+    "titles": ["프랑스 크리에이티브 하우스", "브랜드 이야기", "문의", "법적 고지", "개인정보 처리방침", "뉴스레터", "페이지를 찾을 수 없습니다"],
+    "descriptions": ["LEVCHIN은 디자인, 패션, 액세서리, 인테리어 오브제로 창작의 영역을 넓혀가는 프랑스 크리에이티브 하우스입니다.", "LEVCHIN의 시작과 공동 창립자들, 그리고 현재 준비 중인 첫 컬렉션에 담긴 창작 비전을 소개합니다.", "LEVCHIN에 대한 질문, 협업 제안 및 업무 관련 문의를 보내주세요.", "LEVCHIN 공식 웹사이트의 운영자, 호스팅 및 이용에 관한 정보를 확인하세요.", "LEVCHIN의 문의 및 뉴스레터 구독 관련 개인정보 처리 방식과 권리 행사 방법을 확인하세요.", "LEVCHIN 뉴스레터 구독 확인 페이지입니다.", "요청하신 페이지를 찾을 수 없습니다. LEVCHIN 홈페이지로 돌아가 주세요."]
+  },
+  "zh": {
+    "locale": "zh_CN",
+    "titles": ["法国创意品牌", "品牌故事", "联系我们", "法律声明", "隐私政策", "品牌资讯", "未找到页面"],
+    "descriptions": ["LEVCHIN 是来自法国的创意品牌，创作领域涵盖设计、时装、配饰与家居装饰物件。", "了解 LEVCHIN 的起源、共同创始人，以及正在筹备的首个系列背后的创作理念。", "如需了解 LEVCHIN、提出合作建议或洽谈业务，欢迎与我们联系。", "查阅 LEVCHIN 官方网站的发布者、托管服务及网站使用相关信息。", "了解 LEVCHIN 如何处理咨询和资讯订阅中的个人数据，以及如何行使您的权利。", "确认您已订阅 LEVCHIN 品牌资讯。", "未找到您请求的页面。请返回 LEVCHIN 首页。"]
+  }
+}

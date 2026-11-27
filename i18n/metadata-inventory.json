@@ -1,0 +1,506 @@
+[
+  {
+    "language": "fr",
+    "file": "index.html",
+    "title": "LEVCHIN | Maison de création",
+    "description": "LEVCHIN est une maison française de création dont l’univers s’étend au design, à la mode, aux accessoires et aux objets de décoration.",
+    "url": "https://levchin.fr/",
+    "indexable": true
+  },
+  {
+    "language": "fr",
+    "file": "histoire.html",
+    "title": "LEVCHIN | Notre histoire",
+    "description": "Découvrez les origines de LEVCHIN, la rencontre de ses fondateurs et la vision créative qui accompagne la préparation de sa première collection.",
+    "url": "https://levchin.fr/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "fr",
+    "file": "contact.html",
+    "title": "LEVCHIN | Contact",
+    "description": "Contactez la maison LEVCHIN pour un renseignement, une proposition de collaboration ou une demande professionnelle.",
+    "url": "https://levchin.fr/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "fr",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | Mentions légales",
+    "description": "Consultez les informations relatives à l’édition, à l’hébergement et à l’utilisation du site officiel de LEVCHIN.",
+    "url": "https://levchin.fr/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "fr",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | Politique de confidentialité",
+    "description": "Découvrez comment LEVCHIN traite les données personnelles liées aux demandes de contact et à la newsletter, et comment exercer vos droits.",
+    "url": "https://levchin.fr/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "fr",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | Newsletter",
+    "description": "Retrouvez la confirmation de votre inscription à la newsletter LEVCHIN.",
+    "url": "https://levchin.fr/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "fr",
+    "file": "404.html",
+    "title": "LEVCHIN | Page introuvable",
+    "description": "La page demandée est introuvable. Retrouvez la maison LEVCHIN depuis l’accueil.",
+    "url": "https://levchin.fr/404.html",
+    "indexable": false
+  },
+  {
+    "language": "en",
+    "file": "index.html",
+    "title": "LEVCHIN | Creative house",
+    "description": "LEVCHIN is a French creative house working across design, fashion, accessories and decorative objects.",
+    "url": "https://levchin.fr/en/",
+    "indexable": true
+  },
+  {
+    "language": "en",
+    "file": "histoire.html",
+    "title": "LEVCHIN | Our story",
+    "description": "Discover the origins of LEVCHIN, its founders and the creative vision behind its first collection, currently in preparation.",
+    "url": "https://levchin.fr/en/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "en",
+    "file": "contact.html",
+    "title": "LEVCHIN | Contact",
+    "description": "Contact LEVCHIN for information, collaboration proposals or professional enquiries.",
+    "url": "https://levchin.fr/en/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "en",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | Legal notice",
+    "description": "Information about the publisher, hosting and use of the official LEVCHIN website.",
+    "url": "https://levchin.fr/en/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "en",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | Privacy policy",
+    "description": "Learn how LEVCHIN handles personal data from contact enquiries and newsletter subscriptions, and how to exercise your rights.",
+    "url": "https://levchin.fr/en/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "en",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | Newsletter",
+    "description": "Confirmation of your subscription to the LEVCHIN newsletter.",
+    "url": "https://levchin.fr/en/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "en",
+    "file": "404.html",
+    "title": "LEVCHIN | Page not found",
+    "description": "The requested page could not be found. Return to the LEVCHIN homepage.",
+    "url": "https://levchin.fr/en/404.html",
+    "indexable": false
+  },
+  {
+    "language": "es",
+    "file": "index.html",
+    "title": "LEVCHIN | Casa de creación",
+    "description": "LEVCHIN es una casa francesa de creación cuyo universo abarca el diseño, la moda, los accesorios y los objetos de decoración.",
+    "url": "https://levchin.fr/es/",
+    "indexable": true
+  },
+  {
+    "language": "es",
+    "file": "histoire.html",
+    "title": "LEVCHIN | Nuestra historia",
+    "description": "Descubra los orígenes de LEVCHIN, sus fundadores y la visión creativa que guía su primera colección, actualmente en preparación.",
+    "url": "https://levchin.fr/es/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "es",
+    "file": "contact.html",
+    "title": "LEVCHIN | Contacto",
+    "description": "Contacte con LEVCHIN para solicitar información, proponer una colaboración o realizar una consulta profesional.",
+    "url": "https://levchin.fr/es/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "es",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | Aviso legal",
+    "description": "Información sobre la edición, el alojamiento y el uso del sitio web oficial de LEVCHIN.",
+    "url": "https://levchin.fr/es/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "es",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | Política de privacidad",
+    "description": "Conozca cómo trata LEVCHIN los datos personales de las consultas y las suscripciones al boletín, y cómo ejercer sus derechos.",
+    "url": "https://levchin.fr/es/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "es",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | Boletín de noticias",
+    "description": "Confirmación de su suscripción al boletín de noticias de LEVCHIN.",
+    "url": "https://levchin.fr/es/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "es",
+    "file": "404.html",
+    "title": "LEVCHIN | Página no encontrada",
+    "description": "No se ha encontrado la página solicitada. Vuelva a la página de inicio de LEVCHIN.",
+    "url": "https://levchin.fr/es/404.html",
+    "indexable": false
+  },
+  {
+    "language": "de",
+    "file": "index.html",
+    "title": "LEVCHIN | Französisches Haus für Gestaltung",
+    "description": "LEVCHIN ist ein französisches Haus für Gestaltung, dessen kreatives Spektrum Design, Mode, Accessoires und dekorative Objekte umfasst.",
+    "url": "https://levchin.fr/de/",
+    "indexable": true
+  },
+  {
+    "language": "de",
+    "file": "histoire.html",
+    "title": "LEVCHIN | Unsere Geschichte",
+    "description": "Entdecken Sie die Ursprünge von LEVCHIN, seine Gründer und die kreative Vision hinter der ersten Kollektion, die derzeit entsteht.",
+    "url": "https://levchin.fr/de/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "de",
+    "file": "contact.html",
+    "title": "LEVCHIN | Kontakt",
+    "description": "Kontaktieren Sie LEVCHIN für Auskünfte, Kooperationsvorschläge oder geschäftliche Anfragen.",
+    "url": "https://levchin.fr/de/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "de",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | Rechtliche Hinweise",
+    "description": "Informationen zum Herausgeber, zum Hosting und zur Nutzung der offiziellen Website von LEVCHIN.",
+    "url": "https://levchin.fr/de/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "de",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | Datenschutzerklärung",
+    "description": "Erfahren Sie, wie LEVCHIN personenbezogene Daten aus Kontaktanfragen und Newsletter-Anmeldungen verarbeitet und wie Sie Ihre Rechte ausüben können.",
+    "url": "https://levchin.fr/de/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "de",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | Newsletter",
+    "description": "Bestätigung Ihrer Anmeldung zum Newsletter von LEVCHIN.",
+    "url": "https://levchin.fr/de/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "de",
+    "file": "404.html",
+    "title": "LEVCHIN | Seite nicht gefunden",
+    "description": "Die angeforderte Seite wurde nicht gefunden. Kehren Sie zur Startseite von LEVCHIN zurück.",
+    "url": "https://levchin.fr/de/404.html",
+    "indexable": false
+  },
+  {
+    "language": "it",
+    "file": "index.html",
+    "title": "LEVCHIN | Maison creativa",
+    "description": "LEVCHIN è una maison francese il cui universo creativo spazia dal design alla moda, dagli accessori agli oggetti decorativi.",
+    "url": "https://levchin.fr/it/",
+    "indexable": true
+  },
+  {
+    "language": "it",
+    "file": "histoire.html",
+    "title": "LEVCHIN | La nostra storia",
+    "description": "Scopra le origini di LEVCHIN, i suoi fondatori e la visione creativa alla base della prima collezione, attualmente in preparazione.",
+    "url": "https://levchin.fr/it/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "it",
+    "file": "contact.html",
+    "title": "LEVCHIN | Contatti",
+    "description": "Contatti LEVCHIN per informazioni, proposte di collaborazione o richieste professionali.",
+    "url": "https://levchin.fr/it/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "it",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | Note legali",
+    "description": "Informazioni sull’editore, sull’hosting e sull’utilizzo del sito ufficiale di LEVCHIN.",
+    "url": "https://levchin.fr/it/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "it",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | Informativa sulla privacy",
+    "description": "Scopra come LEVCHIN tratta i dati personali delle richieste di contatto e delle iscrizioni alla newsletter e come esercitare i Suoi diritti.",
+    "url": "https://levchin.fr/it/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "it",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | Newsletter",
+    "description": "Conferma della Sua iscrizione alla newsletter LEVCHIN.",
+    "url": "https://levchin.fr/it/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "it",
+    "file": "404.html",
+    "title": "LEVCHIN | Pagina non trovata",
+    "description": "La pagina richiesta non è stata trovata. Torni alla pagina iniziale di LEVCHIN.",
+    "url": "https://levchin.fr/it/404.html",
+    "indexable": false
+  },
+  {
+    "language": "pt",
+    "file": "index.html",
+    "title": "LEVCHIN | Casa de criação",
+    "description": "A LEVCHIN é uma casa francesa de criação cujo universo abrange o design, a moda, os acessórios e os objetos de decoração.",
+    "url": "https://levchin.fr/pt/",
+    "indexable": true
+  },
+  {
+    "language": "pt",
+    "file": "histoire.html",
+    "title": "LEVCHIN | A nossa história",
+    "description": "Conheça as origens da LEVCHIN, os seus fundadores e a visão criativa que orienta a primeira coleção, atualmente em preparação.",
+    "url": "https://levchin.fr/pt/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "pt",
+    "file": "contact.html",
+    "title": "LEVCHIN | Contacto",
+    "description": "Contacte a LEVCHIN para obter informações, propor uma colaboração ou apresentar um pedido profissional.",
+    "url": "https://levchin.fr/pt/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "pt",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | Aviso legal",
+    "description": "Informações sobre a edição, o alojamento e a utilização do site oficial da LEVCHIN.",
+    "url": "https://levchin.fr/pt/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "pt",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | Política de privacidade",
+    "description": "Saiba como a LEVCHIN trata os dados pessoais dos pedidos de contacto e das subscrições da newsletter e como exercer os seus direitos.",
+    "url": "https://levchin.fr/pt/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "pt",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | Newsletter",
+    "description": "Confirmação da sua subscrição da newsletter LEVCHIN.",
+    "url": "https://levchin.fr/pt/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "pt",
+    "file": "404.html",
+    "title": "LEVCHIN | Página não encontrada",
+    "description": "A página solicitada não foi encontrada. Volte à página inicial da LEVCHIN.",
+    "url": "https://levchin.fr/pt/404.html",
+    "indexable": false
+  },
+  {
+    "language": "ja",
+    "file": "index.html",
+    "title": "LEVCHIN | フランスのクリエイティブメゾン",
+    "description": "LEVCHINは、デザイン、ファッション、アクセサリー、インテリアオブジェへと創作の世界を広げるフランスのメゾンです。",
+    "url": "https://levchin.fr/ja/",
+    "indexable": true
+  },
+  {
+    "language": "ja",
+    "file": "histoire.html",
+    "title": "LEVCHIN | メゾンの歩み",
+    "description": "LEVCHINの原点と創設者たち、そして現在準備を進めているファーストコレクションに込めた創作のビジョンをご紹介します。",
+    "url": "https://levchin.fr/ja/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "ja",
+    "file": "contact.html",
+    "title": "LEVCHIN | お問い合わせ",
+    "description": "LEVCHINに関するご質問、協業のご提案、お仕事のご相談はこちらからお問い合わせください。",
+    "url": "https://levchin.fr/ja/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "ja",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | 法的情報",
+    "description": "LEVCHIN公式サイトの運営者、ホスティングおよびご利用に関する情報をご案内します。",
+    "url": "https://levchin.fr/ja/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "ja",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | プライバシーポリシー",
+    "description": "お問い合わせやニュースレター登録に伴う個人データの取り扱いと、ご自身の権利の行使方法についてご案内します。",
+    "url": "https://levchin.fr/ja/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "ja",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | ニュースレター",
+    "description": "LEVCHINニュースレターへのご登録を確認するページです。",
+    "url": "https://levchin.fr/ja/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "ja",
+    "file": "404.html",
+    "title": "LEVCHIN | ページが見つかりません",
+    "description": "お探しのページが見つかりません。LEVCHINのホームページへお戻りください。",
+    "url": "https://levchin.fr/ja/404.html",
+    "indexable": false
+  },
+  {
+    "language": "ko",
+    "file": "index.html",
+    "title": "LEVCHIN | 프랑스 크리에이티브 하우스",
+    "description": "LEVCHIN은 디자인, 패션, 액세서리, 인테리어 오브제로 창작의 영역을 넓혀가는 프랑스 크리에이티브 하우스입니다.",
+    "url": "https://levchin.fr/ko/",
+    "indexable": true
+  },
+  {
+    "language": "ko",
+    "file": "histoire.html",
+    "title": "LEVCHIN | 브랜드 이야기",
+    "description": "LEVCHIN의 시작과 공동 창립자들, 그리고 현재 준비 중인 첫 컬렉션에 담긴 창작 비전을 소개합니다.",
+    "url": "https://levchin.fr/ko/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "ko",
+    "file": "contact.html",
+    "title": "LEVCHIN | 문의",
+    "description": "LEVCHIN에 대한 질문, 협업 제안 및 업무 관련 문의를 보내주세요.",
+    "url": "https://levchin.fr/ko/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "ko",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | 법적 고지",
+    "description": "LEVCHIN 공식 웹사이트의 운영자, 호스팅 및 이용에 관한 정보를 확인하세요.",
+    "url": "https://levchin.fr/ko/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "ko",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | 개인정보 처리방침",
+    "description": "LEVCHIN의 문의 및 뉴스레터 구독 관련 개인정보 처리 방식과 권리 행사 방법을 확인하세요.",
+    "url": "https://levchin.fr/ko/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "ko",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | 뉴스레터",
+    "description": "LEVCHIN 뉴스레터 구독 확인 페이지입니다.",
+    "url": "https://levchin.fr/ko/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "ko",
+    "file": "404.html",
+    "title": "LEVCHIN | 페이지를 찾을 수 없습니다",
+    "description": "요청하신 페이지를 찾을 수 없습니다. LEVCHIN 홈페이지로 돌아가 주세요.",
+    "url": "https://levchin.fr/ko/404.html",
+    "indexable": false
+  },
+  {
+    "language": "zh",
+    "file": "index.html",
+    "title": "LEVCHIN | 法国创意品牌",
+    "description": "LEVCHIN 是来自法国的创意品牌，创作领域涵盖设计、时装、配饰与家居装饰物件。",
+    "url": "https://levchin.fr/zh/",
+    "indexable": true
+  },
+  {
+    "language": "zh",
+    "file": "histoire.html",
+    "title": "LEVCHIN | 品牌故事",
+    "description": "了解 LEVCHIN 的起源、共同创始人，以及正在筹备的首个系列背后的创作理念。",
+    "url": "https://levchin.fr/zh/histoire.html",
+    "indexable": true
+  },
+  {
+    "language": "zh",
+    "file": "contact.html",
+    "title": "LEVCHIN | 联系我们",
+    "description": "如需了解 LEVCHIN、提出合作建议或洽谈业务，欢迎与我们联系。",
+    "url": "https://levchin.fr/zh/contact.html",
+    "indexable": true
+  },
+  {
+    "language": "zh",
+    "file": "mentions-legales.html",
+    "title": "LEVCHIN | 法律声明",
+    "description": "查阅 LEVCHIN 官方网站的发布者、托管服务及网站使用相关信息。",
+    "url": "https://levchin.fr/zh/mentions-legales.html",
+    "indexable": true
+  },
+  {
+    "language": "zh",
+    "file": "politique-confidentialite.html",
+    "title": "LEVCHIN | 隐私政策",
+    "description": "了解 LEVCHIN 如何处理咨询和资讯订阅中的个人数据，以及如何行使您的权利。",
+    "url": "https://levchin.fr/zh/politique-confidentialite.html",
+    "indexable": true
+  },
+  {
+    "language": "zh",
+    "file": "newsletter-confirmation.html",
+    "title": "LEVCHIN | 品牌资讯",
+    "description": "确认您已订阅 LEVCHIN 品牌资讯。",
+    "url": "https://levchin.fr/zh/newsletter-confirmation.html",
+    "indexable": false
+  },
+  {
+    "language": "zh",
+    "file": "404.html",
+    "title": "LEVCHIN | 未找到页面",
+    "description": "未找到您请求的页面。请返回 LEVCHIN 首页。",
+    "url": "https://levchin.fr/zh/404.html",
+    "indexable": false
+  }
+]

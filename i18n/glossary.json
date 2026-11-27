@@ -1,0 +1,214 @@
+{
+  "status": "Référence éditoriale assistée ; variantes grammaticales selon le contexte ; pas de certification native",
+  "languages": [
+    "fr",
+    "en",
+    "es",
+    "de",
+    "it",
+    "pt",
+    "ja",
+    "ko",
+    "zh"
+  ],
+  "terms": [
+    {
+      "fr": "Maison de création",
+      "en": "Creative house",
+      "es": "Casa de creación",
+      "de": "Haus für Gestaltung",
+      "it": "Maison creativa",
+      "pt": "Casa de criação",
+      "ja": "クリエイティブメゾン",
+      "ko": "크리에이티브 하우스",
+      "zh": "创意品牌"
+    },
+    {
+      "fr": "Maison française de création",
+      "en": "French creative house",
+      "es": "Casa francesa de creación",
+      "de": "Französisches Haus für Gestaltung",
+      "it": "Maison creativa francese",
+      "pt": "Casa francesa de criação",
+      "ja": "フランスのクリエイティブメゾン",
+      "ko": "프랑스 크리에이티브 하우스",
+      "zh": "法国创意品牌"
+    },
+    {
+      "fr": "La Maison",
+      "en": "The House",
+      "es": "La Casa",
+      "de": "Das Haus",
+      "it": "La Maison",
+      "pt": "A Casa",
+      "ja": "メゾン",
+      "ko": "메종",
+      "zh": "关于品牌"
+    },
+    {
+      "fr": "Notre histoire",
+      "en": "Our story",
+      "es": "Nuestra historia",
+      "de": "Unsere Geschichte",
+      "it": "La nostra storia",
+      "pt": "A nossa história",
+      "ja": "メゾンの歴史",
+      "ko": "메종의 이야기",
+      "zh": "品牌故事"
+    },
+    {
+      "fr": "Créations",
+      "en": "Creations",
+      "es": "Creaciones",
+      "de": "Kreationen",
+      "it": "Creazioni",
+      "pt": "Criações",
+      "ja": "クリエーション",
+      "ko": "크리에이션",
+      "zh": "作品"
+    },
+    {
+      "fr": "Collections",
+      "en": "Collections",
+      "es": "Colecciones",
+      "de": "Kollektionen",
+      "it": "Collezioni",
+      "pt": "Coleções",
+      "ja": "コレクション",
+      "ko": "컬렉션",
+      "zh": "系列"
+    },
+    {
+      "fr": "Design",
+      "en": "Design",
+      "es": "Diseño",
+      "de": "Design",
+      "it": "Design",
+      "pt": "Design",
+      "ja": "デザイン",
+      "ko": "디자인",
+      "zh": "设计"
+    },
+    {
+      "fr": "Mode",
+      "en": "Fashion",
+      "es": "Moda",
+      "de": "Mode",
+      "it": "Moda",
+      "pt": "Moda",
+      "ja": "ファッション",
+      "ko": "패션",
+      "zh": "时装"
+    },
+    {
+      "fr": "Accessoires",
+      "en": "Accessories",
+      "es": "Accesorios",
+      "de": "Accessoires",
+      "it": "Accessori",
+      "pt": "Acessórios",
+      "ja": "アクセサリー",
+      "ko": "액세서리",
+      "zh": "配饰"
+    },
+    {
+      "fr": "Objets de décoration",
+      "en": "Decorative objects",
+      "es": "Objetos decorativos",
+      "de": "Dekorationsobjekte",
+      "it": "Oggetti decorativi",
+      "pt": "Objetos decorativos",
+      "ja": "インテリアオブジェ",
+      "ko": "장식 오브제",
+      "zh": "装饰摆件"
+    },
+    {
+      "fr": "Nous contacter",
+      "en": "Contact us",
+      "es": "Contactar",
+      "de": "Kontakt",
+      "it": "Contatti",
+      "pt": "Contacte-nos",
+      "ja": "お問い合わせ",
+      "ko": "문의하기",
+      "zh": "联系我们"
+    },
+    {
+      "fr": "Newsletter",
+      "en": "Newsletter",
+      "es": "Boletín",
+      "de": "Newsletter",
+      "it": "Newsletter",
+      "pt": "Newsletter",
+      "ja": "ニュースレター",
+      "ko": "뉴스레터",
+      "zh": "电子通讯"
+    },
+    {
+      "fr": "Inscription",
+      "en": "Subscription",
+      "es": "Suscripción",
+      "de": "Anmeldung",
+      "it": "Iscrizione",
+      "pt": "Subscrição",
+      "ja": "登録",
+      "ko": "구독",
+      "zh": "订阅"
+    },
+    {
+      "fr": "Désinscription",
+      "en": "Unsubscribe",
+      "es": "Cancelar la suscripción",
+      "de": "Abmelden",
+      "it": "Annullare l’iscrizione",
+      "pt": "Cancelar a subscrição",
+      "ja": "登録解除",
+      "ko": "구독 취소",
+      "zh": "取消订阅"
+    },
+    {
+      "fr": "Politique de confidentialité",
+      "en": "Privacy policy",
+      "es": "Política de privacidad",
+      "de": "Datenschutzerklärung",
+      "it": "Informativa sulla privacy",
+      "pt": "Política de privacidade",
+      "ja": "プライバシーポリシー",
+      "ko": "개인정보 처리방침",
+      "zh": "隐私政策"
+    },
+    {
+      "fr": "Mentions légales",
+      "en": "Legal notice",
+      "es": "Aviso legal",
+      "de": "Impressum",
+      "it": "Note legali",
+      "pt": "Informações legais",
+      "ja": "法的情報",
+      "ko": "법적 고지",
+      "zh": "法律声明"
+    },
+    {
+      "fr": "Consentement",
+      "en": "Consent",
+      "es": "Consentimiento",
+      "de": "Einwilligung",
+      "it": "Consenso",
+      "pt": "Consentimento",
+      "ja": "同意",
+      "ko": "동의",
+      "zh": "同意"
+    },
+    {
+      "fr": "Création mixte",
+      "en": "Unisex designs",
+      "es": "Creaciones unisex",
+      "de": "Unisex-Kreationen",
+      "it": "Creazioni unisex",
+      "pt": "Criações unissexo",
+      "ja": "性別を問わないデザイン",
+      "ko": "성별에 구애받지 않는 디자인",
+      "zh": "不分性别的设计"
+    }
+  ]
+}
