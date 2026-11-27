@@ -1065,17 +1065,19 @@ h2 {
 }
 
 .language-custom-button {
+  position: relative;
   width: max-content;
   min-width: 0;
   border: 0;
-  border-bottom: 1px solid rgba(239, 230, 221, 0.44);
+  border-bottom: 0;
   border-radius: 0;
   color: var(--text);
   background: transparent;
   cursor: pointer;
   font: inherit;
+  line-height: 1.25;
   outline: 0;
-  padding: 0 0 2px;
+  padding: 0;
   text-align: left;
   min-height: 32px;
 }
@@ -1149,8 +1151,14 @@ body :is(input[type="text"], input[type="email"], input[type="search"], input[ty
 }
 
 .language-custom-button::after {
-  content: none;
-  display: none;
+  content: "";
+  display: block;
+  position: absolute;
+  inset-inline: 0;
+  top: calc(50% + .625em + 1px);
+  height: 1px;
+  background: rgba(239, 230, 221, .44);
+  pointer-events: none;
 }
 
 .language-custom-button i {
@@ -3119,24 +3127,8 @@ body:has(#letter-dialog[open]) {overflow:hidden}
 @media (any-pointer: coarse) {
   .nav-link, .language-custom-button, .legal-back-link { min-height: 44px; }
 }
-@media (max-width: 760px), (any-pointer: coarse) {
-  .site-footer .language-custom-button {
-    position: relative;
-    border-bottom: 0;
-    padding-block: 0;
-    line-height: 1.25;
-    min-height: 44px;
-  }
-  .site-footer .language-custom-button::after {
-    content: "";
-    display: block;
-    position: absolute;
-    inset-inline: 0;
-    top: calc(50% + .625em + 2px);
-    height: 1px;
-    background: rgba(239, 230, 221, .44);
-    pointer-events: none;
-  }
+@media (max-width: 760px) {
+  .site-footer .language-custom-button { min-height: 44px; }
 }
 #letter-dialog.captcha-active { position: fixed; inset: 0; margin: auto; z-index: 1000; box-shadow: 0 0 0 100vmax rgb(0 0 0 / .74); }
 
