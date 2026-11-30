@@ -19,7 +19,10 @@ const story = extract('maison-copy.js', 'const copy =', 'const article =', 'copy
 const legal = extract('legal-translations.js', 'const legalCopy =', 'function escapeHTML', 'legalCopy');
 const privacy = extract('legal-translations.js', 'const privacyCopy =', 'function formatPrivacyDate', 'privacyCopy');
 const dates = extract('legal-translations.js', 'const privacyUpdatedLabels =', 'const privacyCopy =', 'privacyUpdatedLabels');
-const route = (lang, file) => (lang === 'fr' ? '/' : `/${lang}/`) + (file === 'index.html' ? '' : file);
+const routes = Object.fromEntries(languages.map(lang => [lang, Object.fromEntries(files.map(file => {
+  const prefix = lang === 'fr' ? '/' : `/${lang}/`;
+  return [file, prefix + (file === 'index.html' ? '' : path.basename(file, '.html'))];
+}))]));
 (async () => {
   const browser = await chromium.launch({headless: true, channel: 'chrome'});
   try {
@@ -30,9 +33,9 @@ const route = (lang, file) => (lang === 'fr' ? '/' : `/${lang}/`) + (file === 'i
       if (!privacy[language]) throw new Error(`Missing full privacy translation: ${language}`);
       for (const [index, file] of files.entries()) {
         const template = read(`tools/templates/${file}`);
-        const result = await page.evaluate(({template, language, index, file, languages, files, metadata, accessibility, story, legal, privacy, dates}) => {
+        const result = await page.evaluate(({template, language, index, file, languages, files, routes, metadata, accessibility, story, legal, privacy, dates}) => {
           const doc = new DOMParser().parseFromString(template, 'text/html');
-          const urlFor = (lang, file) => (lang === 'fr' ? '/' : `/${lang}/`) + (file === 'index.html' ? '' : file);
+          const urlFor = (lang, file) => routes[lang][file];
           const canonical = 'https://levchin.fr' + urlFor(language, file);
           const seo = metadata[language];
           doc.documentElement.lang = language;
@@ -148,9 +151,8 @@ const route = (lang, file) => (lang === 'fr' ? '/' : `/${lang}/`) + (file === 'i
           // All generated images keep their existing artwork; only intrinsic dimensions are supplied.
           
           return {html: '<!DOCTYPE html>\n' + doc.documentElement.outerHTML + '\n', title:doc.title, description:seo.descriptions[index], canonical};
-        }, {template, language, index, file, languages, files, metadata, accessibility, story, legal, privacy, dates});
-        const output = path.join(root, route(language, file).slice(1) || 'index.html');
-        const destination = output.endsWith(path.sep) || file === 'index.html' && language !== 'fr' ? path.join(root, language, 'index.html') : output;
+        }, {template, language, index, file, languages, files, routes, metadata, accessibility, story, legal, privacy, dates});
+        const destination = path.join(root, language === 'fr' ? '' : language, file);
         fs.mkdirSync(path.dirname(destination), {recursive:true}); fs.writeFileSync(destination, result.html);
         inventory.push({language,file,title:result.title,description:result.description,url:result.canonical,indexable:index<5});
       }

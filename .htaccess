@@ -1,0 +1,11 @@
+# Public page addresses. Only the known site pages participate in routing.
+Options -MultiViews
+RewriteEngine On
+
+# Only redirect explicit client requests, including legacy newsletter links.
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*\.html(?:[?\s])"
+RewriteRule ^((?:en/|de/|es/|it/|pt/|ja/|ko/|zh/)?)index\.html$ /$1 [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*\.html(?:[?\s])"
+RewriteRule ^((?:(?:en|de|es|it|pt|ja|ko|zh)/)?(?:contact|histoire|mentions-legales|politique-confidentialite|newsletter-confirmation|404))\.html$ /$1 [R=301,L]
+
+RewriteRule ^((?:(?:en|de|es|it|pt|ja|ko|zh)/)?(?:contact|histoire|mentions-legales|politique-confidentialite|newsletter-confirmation|404))$ $1.html [END]

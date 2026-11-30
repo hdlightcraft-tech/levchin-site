@@ -408,8 +408,8 @@ function renderBalancedAboutCopy(element, language) {
 function setLanguage(language) {
   if (!supportedLanguages.includes(language)) language = "fr";
   if (document.documentElement.dataset.localized && language !== document.documentElement.lang) {
-    const file = document.documentElement.dataset.page || "index.html";
-    const target = new URL((language === "fr" ? "/" : `/${language}/`) + (file === "index.html" ? "" : file), location.origin);
+    const option = document.querySelector(`[data-language-select] option[value="${language}"]`);
+    const target = new URL(option.dataset.url, location.origin);
     target.hash = location.hash;
     languageStorage.set("levchin-language", language);
     location.assign(target.href);
