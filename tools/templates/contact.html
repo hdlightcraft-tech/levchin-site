@@ -32,7 +32,7 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=interior-header-1" />
+    <link rel="stylesheet" href="styles.css?v=contact-subject-1" />
   </head>
   <body>
     <div class="site-shell">
@@ -79,7 +79,6 @@
             class="contact-form contact-form-refined"
             action="https://e0aa3ed8.sibforms.com/serve/MUIFANmTQLsj13V8naRnlqKWiOXXZ1mzjYCIPPvAT-oBZrQXActQMHIpmYbzJecBP38as6apAfvX64ja2CIupnup-PTrvC7UlJ6jnB9OFVRMDfZhN1Tvtiq-FSGA0zVhWN1vgZ6f5diZW3F2IRK1RTCMFaI1g--FmUHfGv3VXPl9OP4qOm4hG3EhgAp6U-tXWmudlQT6wQ8pLU7a"
             method="post"
-            novalidate
             data-contact-form
           >
             <p
@@ -188,27 +187,23 @@
                 ></p>
               </div>
 
-            <div class="field-group field-group-full">
-              <label for="contact-subject">
-                <span
-                  data-fr="Objet (facultatif)"
-                  data-en="Subject (optional)"
-                  data-es="Asunto (opcional)"
-                  data-it="Oggetto (facoltativo)"
-                  data-ja="件名（任意）"
-                  data-zh="主题（选填）"
-                  data-de="Betreff (optional)"
-                  data-ko="제목 (선택 사항)"
-                  data-pt="Assunto (opcional)"
-                >Objet (facultatif)</span>
-              </label>
-              <input id="contact-subject" name="CONTACT_SUBJECT" type="text" maxlength="200" />
-              <p
-                id="subject-error"
-                class="field-error"
-                data-field-error="subject"
-                aria-live="polite"
-              ></p>
+            <div class="field-group field-group-full" data-subject-picker hidden>
+              <label for="contact-subject"><span data-fr="Objet *" data-en="Subject *" data-es="Asunto *" data-de="Betreff *" data-it="Oggetto *" data-pt="Assunto *" data-ja="件名 *" data-ko="문의 주제 *" data-zh="主题 *">Objet *</span></label>
+              <select id="contact-subject" data-field-name="subject" data-required-field required disabled aria-describedby="subject-error">
+                <option value="" data-fr="Choisir un objet" data-en="Select a subject" data-es="Seleccione un asunto" data-de="Betreff auswählen" data-it="Selezioni un oggetto" data-pt="Selecione um assunto" data-ja="件名を選択" data-ko="문의 주제 선택" data-zh="请选择主题">Choisir un objet</option>
+                <option value="maison" data-fr="La Maison et sa première collection" data-en="The House and its first collection" data-es="La Maison y su primera colección" data-de="Das Haus und seine erste Kollektion" data-it="La Maison e la sua prima collezione" data-pt="A Maison e a sua primeira coleção" data-ja="メゾンと初のコレクションについて" data-ko="메종과 첫 컬렉션" data-zh="品牌与首个系列">La Maison et sa première collection</option>
+                <option value="press" data-fr="Presse et médias" data-en="Press and media" data-es="Prensa y medios" data-de="Presse und Medien" data-it="Stampa e media" data-pt="Imprensa e meios de comunicação" data-ja="取材・掲載について" data-ko="언론 및 취재 문의" data-zh="媒体与采访">Presse et médias</option>
+                <option value="collaboration" data-fr="Proposition de collaboration" data-en="Collaboration proposal" data-es="Propuesta de colaboración" data-de="Kooperationsanfrage" data-it="Proposta di collaborazione" data-pt="Proposta de colaboração" data-ja="協業のご提案" data-ko="협업 제안" data-zh="合作提案">Proposition de collaboration</option>
+                <option value="privacy" data-fr="Données personnelles" data-en="Personal data" data-es="Datos personales" data-de="Datenschutz" data-it="Dati personali" data-pt="Dados pessoais" data-ja="個人情報について" data-ko="개인정보 문의" data-zh="个人信息">Données personnelles</option>
+                <option value="other" data-fr="Autre" data-en="Other" data-es="Otro" data-de="Sonstiges" data-it="Altro" data-pt="Outro" data-ja="その他" data-ko="기타" data-zh="其他">Autre</option>
+              </select>
+              <p id="subject-error" class="field-error" data-field-error="subject" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group field-group-full" data-subject-detail>
+              <label for="contact-subject-detail"><span data-fr="Précisez votre objet *" data-en="Specify your subject *" data-es="Especifique el asunto *" data-de="Betreff angeben *" data-it="Specifichi l’oggetto *" data-pt="Especifique o assunto *" data-ja="件名をご記入ください *" data-ko="문의 제목을 입력해 주세요 *" data-zh="请填写具体主题 *">Précisez votre objet *</span></label>
+              <input id="contact-subject-detail" name="CONTACT_SUBJECT" type="text" maxlength="200" data-field-name="subjectDetail" data-required-field required aria-describedby="subject-detail-error" />
+              <p id="subject-detail-error" class="field-error" data-field-error="subjectDetail" aria-live="polite"></p>
             </div>
 
             <div class="field-group field-group-full">
@@ -288,6 +283,7 @@
               Certains champs obligatoires sont manquants ou incomplets. Vérifiez les champs en rouge avant d’envoyer votre message.
             </p>
 
+            <p class="contact-privacy"><span data-fr="LEVCHIN utilise ces informations pour répondre à votre demande." data-en="LEVCHIN uses this information to respond to your enquiry." data-es="LEVCHIN utiliza estos datos para responder a su consulta." data-de="LEVCHIN verwendet diese Angaben, um Ihre Anfrage zu beantworten." data-it="LEVCHIN utilizza questi dati per rispondere alla sua richiesta." data-pt="A LEVCHIN utiliza estes dados para responder ao seu pedido." data-ja="LEVCHINは、お問い合わせへの回答のためにご入力いただいた情報を使用します。" data-ko="LEVCHIN은 문의에 답변하기 위해 입력하신 정보를 이용합니다." data-zh="LEVCHIN 使用这些信息回复您的咨询。">LEVCHIN utilise ces informations pour répondre à votre demande.</span> <a href="politique-confidentialite.html" data-fr="Politique de confidentialité" data-en="Privacy policy" data-es="Política de privacidad" data-it="Informativa sulla privacy" data-ja="プライバシーポリシー" data-zh="隐私政策" data-de="Datenschutzerklärung" data-ko="개인정보 처리방침" data-pt="Política de privacidade">Politique de confidentialité</a></p>
             <p role="status" data-contact-result hidden></p>
             <button class="form-submit" type="submit" data-contact-submit>
               <span
@@ -386,7 +382,7 @@
       </div>
 
       <script src="site-config.js"></script>
-      <script src="script.js?v=pointer-focus"></script>
+      <script src="script.js?v=contact-subject-1"></script>
     </div>
   </body>
 </html>

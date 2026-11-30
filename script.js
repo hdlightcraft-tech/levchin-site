@@ -1000,6 +1000,11 @@ if (contactForm) {
   const messageField = contactForm.querySelector("#contact-message");
   const messageCount = contactForm.querySelector("[data-message-count]");
   const formFields = Array.from(contactForm.querySelectorAll("[data-field-name]"));
+  const subject = contactForm.querySelector("#contact-subject");
+  const subjectDetail = contactForm.querySelector("#contact-subject-detail");
+  contactForm.noValidate = true;
+  subject.disabled = false;
+  subject.closest("[data-subject-picker]").hidden = false;
   const fieldErrors = new Map();
   const contactMessages = {
     required: {
@@ -1110,6 +1115,19 @@ if (contactForm) {
     }
   };
 
+  function syncSubjectDetail() {
+    const other = subject.value === "other";
+    subjectDetail.closest("[data-subject-detail]").hidden = !other;
+    subjectDetail.disabled = !other;
+    subjectDetail.required = other;
+    if (!other) {
+      subjectDetail.value = "";
+      setFieldError(subjectDetail, "");
+    }
+  }
+  subject.addEventListener("change", syncSubjectDetail);
+  syncSubjectDetail();
+
   const validateField = (field) => {
     const value = field.value.trim();
     const validationType = field.dataset.validate;
@@ -1146,7 +1164,7 @@ if (contactForm) {
   };
 
   const validateContactForm = () => {
-    const invalidFields = formFields.filter((field) => !validateField(field));
+    const invalidFields = formFields.filter((field) => !field.disabled && !validateField(field));
 
     if (invalidFields.length > 0) {
       contactError?.classList.add("is-visible");
@@ -1198,7 +1216,7 @@ if (contactForm) {
     }
 
     const formData = new FormData(contactForm);
-    if (!formData.get("CONTACT_SUBJECT")?.trim()) formData.set("CONTACT_SUBJECT", "Contact LEVCHIN");
+    formData.set("CONTACT_SUBJECT", subject.value === "other" ? subjectDetail.value.trim() : subject.selectedOptions[0].textContent.trim());
     if (sendButton.disabled) return;
     sendButton.disabled = true;
     const copy = deliveryCopy[getContactLanguage()] || deliveryCopy.fr;
@@ -1209,11 +1227,14 @@ if (contactForm) {
       url.searchParams.set("isAjax", "1");
       const response = await fetch(url, {method: "POST", body: formData, credentials: "omit", signal: AbortSignal.timeout(15000)});
       if (!response.ok || ![true, 1].includes((await response.json()).success)) throw new Error("Submission rejected");
+      deliveryStatus.classList.add("contact-success");
       deliveryStatus.textContent = copy[0];
       contactForm.reset();
+      syncSubjectDetail();
       enhancedSelects.forEach(syncEnhancedSelect);
       updateMessageCount();
     } catch {
+      deliveryStatus.classList.remove("contact-success");
       deliveryStatus.textContent = copy[1];
     } finally {
       sendButton.disabled = false;

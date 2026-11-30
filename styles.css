@@ -1504,6 +1504,13 @@ body :is(input[type="text"], input[type="email"], input[type="search"], input[ty
   min-width: 0;
 }
 
+.contact-form .field-group[hidden] { display: none; }
+#contact-subject { appearance: auto; color-scheme: dark; }
+.contact-privacy, [data-contact-result] { grid-column: 1 / -1; min-width: 0; }
+.contact-privacy { font-size: 0.875rem; line-height: 1.5; }
+.contact-privacy a { text-decoration: underline; }
+.contact-success { white-space: nowrap; overflow-x: auto; font-size: clamp(0.8125rem, 4vw, 1rem); letter-spacing: normal; }
+
 .field-group-full {
   grid-column: 1 / -1;
 }
