@@ -1280,5 +1280,10 @@ if (contactForm) {
   document.addEventListener("focusin", event => {
     if (event.target !== toggle && !nav.contains(event.target)) close();
   });
-  window.matchMedia("(max-width: 640px)").addEventListener("change", close);
+  window.matchMedia("(max-width: 60em)").addEventListener("change", ({ matches }) => {
+    const focused = document.activeElement;
+    close();
+    if (matches && nav.contains(focused)) toggle.focus();
+    if (!matches && focused === toggle) nav.querySelector("a")?.focus();
+  });
 })();
