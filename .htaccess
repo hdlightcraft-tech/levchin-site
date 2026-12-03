@@ -2,6 +2,11 @@
 Options -MultiViews
 RewriteEngine On
 
+# Upgrade public HTTP URLs before resolving the page internally.
+RewriteCond %{HTTP_HOST} ^(?:www\.)?levchin\.fr(?::80)?$ [NC]
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://levchin.fr%{REQUEST_URI} [R=308,L,NE]
+
 # Only redirect explicit client requests, including legacy newsletter links.
 RewriteCond %{THE_REQUEST} "\s/+[^?\s]*\.html(?:[?\s])"
 RewriteRule ^((?:en/|de/|es/|it/|pt/|ja/|ko/|zh/)?)index\.html$ /$1 [R=301,L]
