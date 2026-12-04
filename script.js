@@ -896,10 +896,20 @@ if (newsletterForm) {
   const consent = document.querySelector("#newsletter-consent");
   const trap = newsletterForm.querySelector('[name="email_address_check"]');
   const status = document.querySelector("#newsletter-status");
-  let endpoint = null;
-  let state = "unavailable";
+  let state = "idle";
   let pending = false;
   const messages = {
+    awaiting: {
+      fr: "Consultez votre messagerie pour confirmer votre inscription.",
+      en: "Check your inbox to confirm your subscription.",
+      es: "Revise su correo para confirmar la suscripción.",
+      it: "Controlli la sua casella di posta per confermare l’iscrizione.",
+      de: "Bitte bestätigen Sie Ihre Anmeldung über den Link in der E-Mail.",
+      pt: "Consulte o seu e-mail para confirmar a subscrição.",
+      ja: "届いたメールから登録を確定してください。",
+      ko: "받으신 이메일에서 구독을 확인해 주세요.",
+      zh: "请查收邮件并确认订阅。"
+    },
     pending: {
       fr: "Envoi en cours…", en: "Sending…", es: "Enviando…", it: "Invio in corso…",
       de: "Wird gesendet…", pt: "A enviar…", ja: "送信中…", ko: "전송 중…", zh: "正在发送…"
@@ -935,25 +945,17 @@ if (newsletterForm) {
       status.textContent = state === "unavailable" ? status.dataset[currentLanguage] : messages[state]?.[currentLanguage] || "";
     }
   };
-  try {
-    const url = new URL(window.LEVCHIN_CONFIG?.newsletterUrl);
-    if (url.protocol === "https:" && url.hostname.endsWith(".sibforms.com") && url.pathname.startsWith("/serve/") && !url.username && !url.password) {
-      url.searchParams.set("isAjax", "1");
-      endpoint = url.href;
-      email.disabled = false;
-      button.disabled = false;
-      state = "idle";
-    }
-  } catch { /* No submission without a valid public Brevo endpoint. */ }
+  email.disabled = false;
+  button.disabled = false;
   renderStatus();
   document.addEventListener("levchin:languagechange", renderStatus);
   email.addEventListener("input", () => {
     email.removeAttribute("aria-invalid");
-    if (!pending && endpoint) { state = "idle"; renderStatus(); }
+    if (!pending) { state = "idle"; renderStatus(); }
   });
   newsletterForm.addEventListener("submit", async event => {
     event.preventDefault();
-    if (!endpoint || pending || !newsletterForm.reportValidity()) return;
+    if (pending || !newsletterForm.reportValidity()) return;
     // Keep Brevo’s native honeypot and reject filled traps before making a request.
     if (trap.value) return;
     pending = true;
@@ -962,29 +964,17 @@ if (newsletterForm) {
     newsletterForm.elements.locale.value = ["fr", "en", "es", "it", "pt", "de"].includes(currentLanguage) ? currentLanguage : "fr";
     newsletterForm.elements.LANGUE_NEWSLETTER.value = currentLanguage;
     const body = new FormData(newsletterForm);
-    body.set("g-recaptcha-response", window.LEVCHIN_CAPTCHA.token());
     consent.disabled = true;
     email.readOnly = true;
     button.disabled = true;
     renderStatus();
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 15000);
     try {
-      // Same public multipart POST used by Brevo's HTML embed; no secret or redirect.
-      const response = await fetch(endpoint, { method: "POST", body, credentials: "omit", signal: controller.signal });
-      const result = await response.json();
-      if (!response.ok || ![true, 1].includes(result.success)) {
-        if (result.errors?.EMAIL) email.setAttribute("aria-invalid", "true");
-        throw new Error("Subscription not accepted");
-      }
-      state = "idle";
-      showReceipt(true);
+      await window.submitLevchinForm(newsletterForm, body, "newsletter", currentLanguage);
+      state = "awaiting";
       newsletterForm.reset();
     } catch {
       state = "error";
     } finally {
-      window.LEVCHIN_CAPTCHA?.reset();
-      clearTimeout(timeout);
       pending = false;
       consent.disabled = false;
       email.readOnly = false;
@@ -1222,11 +1212,8 @@ if (contactForm) {
     const copy = deliveryCopy[getContactLanguage()] || deliveryCopy.fr;
     deliveryStatus.hidden = true;
     try {
-      const url = new URL(contactForm.action);
-      if (url.protocol !== "https:" || !url.hostname.endsWith(".sibforms.com") || !url.pathname.startsWith("/serve/")) throw new Error("Invalid form endpoint");
-      url.searchParams.set("isAjax", "1");
-      const response = await fetch(url, {method: "POST", body: formData, credentials: "omit", signal: AbortSignal.timeout(15000)});
-      if (!response.ok || ![true, 1].includes((await response.json()).success)) throw new Error("Submission rejected");
+      formData.set("subject", subject.value);
+      await window.submitLevchinForm(contactForm, formData, "contact", getContactLanguage());
       deliveryStatus.classList.add("contact-success");
       deliveryStatus.textContent = copy[0];
       contactForm.reset();

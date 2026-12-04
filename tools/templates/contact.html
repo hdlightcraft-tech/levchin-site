@@ -77,7 +77,7 @@
 
           <form
             class="contact-form contact-form-refined"
-            action="https://e0aa3ed8.sibforms.com/serve/MUIFANmTQLsj13V8naRnlqKWiOXXZ1mzjYCIPPvAT-oBZrQXActQMHIpmYbzJecBP38as6apAfvX64ja2CIupnup-PTrvC7UlJ6jnB9OFVRMDfZhN1Tvtiq-FSGA0zVhWN1vgZ6f5diZW3F2IRK1RTCMFaI1g--FmUHfGv3VXPl9OP4qOm4hG3EhgAp6U-tXWmudlQT6wQ8pLU7a"
+            action="/api/forms.php"
             method="post"
             data-contact-form
           >
@@ -225,7 +225,7 @@
                   Message *
                 </span>
               </label>
-              <textarea
+              <input type="text" hidden name="email_address_check" tabindex="-1" autocomplete="off"><textarea
                 id="contact-message"
                 name="CONTACT_MESSAGE"
                 rows="8"
@@ -384,8 +384,8 @@
         <span class="coming-soon-close" aria-hidden="true">✕</span>
       </div>
 
-      <script src="site-config.js"></script>
-      <script src="script.js?v=layout-reflow-1"></script>
+      <script src="form-security.js?v=1"></script>
+      <script src="script.js?v=forms-1"></script>
     </div>
   </body>
 </html>

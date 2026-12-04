@@ -108,6 +108,13 @@ const routes = Object.fromEntries(languages.map(lang => [lang, Object.fromEntrie
                 element.replaceChildren(); const parts = text.split('contact@levchin.fr');
                 parts.forEach((part, n) => { element.append(doc.createTextNode(part)); if (n < parts.length - 1) { const a = doc.createElement('a'); a.href = 'mailto:contact@levchin.fr'; a.textContent = 'contact@levchin.fr'; element.append(a); } });
               }
+              if (text.includes('Cloudflare Turnstile')) {
+                const [before, after] = text.split('Cloudflare Turnstile');
+                const link = doc.createElement('a');
+                link.href = 'https://www.cloudflare.com/turnstile-privacy-policy/';
+                link.textContent = 'Cloudflare Turnstile';
+                element.replaceChildren(before, link, after);
+              }
               legalBody.append(element);
             });
             const back = doc.querySelector('[data-legal-back]');

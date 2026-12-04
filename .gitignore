@@ -6,3 +6,7 @@ i18n/*review.json
 i18n/*audit.json
 i18n/test-results.json
 i18n/changed-files.txt
+
+levchin-private/
+.env*
+*.sqlite*

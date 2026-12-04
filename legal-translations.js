@@ -222,7 +222,7 @@ const privacyCopy = {
     "## Newsletter",
     "L’inscription à la newsletter permet de recevoir des informations relatives à l’évolution de LEVCHIN, à ses créations, à ses lancements, à ses précommandes et à ses communications importantes.",
     "L’inscription à la newsletter est volontaire et repose sur le consentement de l’utilisateur.",
-    "Avec votre consentement, Brevo enregistre votre adresse et votre langue, ainsi que les nom, prénom et civilité que vous choisissez de renseigner. Lorsque vous envoyez le formulaire, votre navigateur contacte Google reCAPTCHA pour détecter les inscriptions automatisées. Après inscription, un seul email vous confirme votre abonnement.",
+    "Avec votre consentement, Brevo enregistre votre adresse et votre langue, ainsi que les nom, prénom et civilité que vous choisissez de renseigner. Pour protéger le formulaire de contact et l’inscription à la newsletter, Cloudflare Turnstile traite votre adresse IP et des signaux techniques de votre navigateur au moment de l’envoi. Après inscription, un seul email vous confirme votre abonnement.",
     "Le formulaire exige un consentement explicite. La conservation de sa preuve et de la confirmation doit être vérifiée dans Brevo avant toute campagne.",
     "Vous pouvez retirer votre consentement à tout moment en vous désinscrivant via le lien présent dans les e-mails envoyés ou en écrivant à : contact@levchin.fr",
     "## Cookies et données techniques",
@@ -293,7 +293,7 @@ const privacyCopy = {
     "## Newsletter",
     "Newsletter subscription allows you to receive information about LEVCHIN, its creations, launches, preorders and important communications.",
     "Subscription is voluntary and based on the user’s consent.",
-    "With your consent, Brevo records your email address and language, and any name or title you choose to provide. When you submit the form, your browser contacts Google reCAPTCHA to detect automated submissions. After subscribing, you receive one email confirming your subscription.",
+    "With your consent, Brevo records your email address and language, and any name or title you choose to provide. When you send a message or subscribe to the newsletter, Cloudflare Turnstile processes your IP address and technical signals from your browser to detect automated submissions. After subscribing, you receive one email confirming your subscription.",
     "The form requires explicit consent. Storage of consent and confirmation records must be verified in Brevo before any campaign.",
     "You may withdraw your consent at any time by unsubscribing through the link in emails or by writing to: contact@levchin.fr",
     "## Cookies and technical data",
@@ -367,7 +367,7 @@ Los datos técnicos necesarios para el funcionamiento y la seguridad del sitio s
 ## Boletín
 La suscripción al boletín permite recibir información sobre la evolución de LEVCHIN, sus creaciones, lanzamientos, pedidos anticipados y comunicaciones importantes.
 La suscripción es voluntaria y se basa en el consentimiento del usuario.
-Con su consentimiento, Brevo registra su dirección de correo electrónico y su idioma, así como el nombre, los apellidos y el tratamiento que decida facilitar. Al enviar el formulario, su navegador se conecta a Google reCAPTCHA para detectar suscripciones automatizadas. Tras suscribirse, recibe un único correo de confirmación.
+Con su consentimiento, Brevo registra su dirección de correo electrónico y su idioma, así como el nombre, los apellidos y el tratamiento que decida facilitar. Al enviar un mensaje o suscribirse al boletín, Cloudflare Turnstile trata su dirección IP y señales técnicas del navegador para detectar envíos automatizados. Tras suscribirse, recibe un único correo de confirmación.
 El formulario exige un consentimiento explícito. Antes de cualquier campaña, debe verificarse en Brevo la conservación de la prueba de consentimiento y de la confirmación.
 Puede retirar su consentimiento en cualquier momento mediante el enlace para cancelar la suscripción incluido en los correos enviados o escribiendo a: contact@levchin.fr
 ## Cookies y datos técnicos
@@ -436,7 +436,7 @@ Technische Daten, die für den Betrieb und die Sicherheit der Website erforderli
 ## Newsletter
 Mit der Anmeldung zum Newsletter erhalten Sie Informationen über die Entwicklung von LEVCHIN, seine Kreationen, Neuerscheinungen, Vorbestellungen und wichtige Mitteilungen.
 Die Anmeldung ist freiwillig und beruht auf der Einwilligung des Nutzers.
-Mit Ihrer Einwilligung speichert Brevo Ihre E-Mail-Adresse und Sprache sowie Vorname, Nachname und Anrede, sofern Sie diese angeben. Beim Absenden des Formulars stellt Ihr Browser eine Verbindung zu Google reCAPTCHA her, um automatisierte Anmeldungen zu erkennen. Nach der Anmeldung erhalten Sie eine einzelne Bestätigungs-E-Mail.
+Mit Ihrer Einwilligung speichert Brevo Ihre E-Mail-Adresse und Sprache sowie Vorname, Nachname und Anrede, sofern Sie diese angeben. Wenn Sie uns schreiben oder den Newsletter abonnieren, verarbeitet Cloudflare Turnstile Ihre IP-Adresse und technische Signale Ihres Browsers, um automatisierte Anfragen zu erkennen. Nach der Anmeldung erhalten Sie eine einzelne Bestätigungs-E-Mail.
 Das Formular verlangt eine ausdrückliche Einwilligung. Vor jeder Kampagne muss in Brevo geprüft werden, ob der Einwilligungsnachweis und die Bestätigung gespeichert werden.
 Sie können Ihre Einwilligung jederzeit über den Abmeldelink in den versendeten E-Mails oder per Nachricht an folgende Adresse widerrufen: contact@levchin.fr
 ## Cookies und technische Daten
@@ -505,7 +505,7 @@ I dati tecnici necessari al funzionamento e alla sicurezza del sito sono conserv
 ## Newsletter
 L’iscrizione alla newsletter consente di ricevere informazioni sullo sviluppo di LEVCHIN, sulle sue creazioni, sui lanci, sui preordini e sulle comunicazioni importanti.
 L’iscrizione è volontaria e si basa sul consenso dell’utente.
-Con il Suo consenso, Brevo registra il Suo indirizzo e-mail e la Sua lingua, nonché il nome, il cognome e il titolo di cortesia che sceglie di indicare. Quando invia il modulo, il browser contatta Google reCAPTCHA per individuare le iscrizioni automatizzate. Dopo l’iscrizione, riceve una sola e-mail di conferma.
+Con il Suo consenso, Brevo registra il Suo indirizzo e-mail e la Sua lingua, nonché il nome, il cognome e il titolo di cortesia che sceglie di indicare. Quando invia un messaggio o si iscrive alla newsletter, Cloudflare Turnstile tratta il suo indirizzo IP e alcuni segnali tecnici del browser per riconoscere gli invii automatizzati. Dopo l’iscrizione, riceve una sola e-mail di conferma.
 Il modulo richiede un consenso esplicito. Prima di ogni campagna, occorre verificare in Brevo la conservazione della prova del consenso e della conferma.
 Può revocare il consenso in qualsiasi momento tramite il link di cancellazione presente nelle e-mail inviate o scrivendo a: contact@levchin.fr
 ## Cookie e dati tecnici
@@ -574,7 +574,7 @@ Os dados técnicos necessários ao funcionamento e à segurança do site são co
 ## Newsletter
 A subscrição da newsletter permite receber informações sobre o desenvolvimento da LEVCHIN, as suas criações, lançamentos, pré-encomendas e comunicações importantes.
 A subscrição é voluntária e baseia-se no consentimento do utilizador.
-Com o seu consentimento, a Brevo regista o seu endereço de correio eletrónico e o seu idioma, bem como o nome próprio, o apelido e a forma de tratamento que optar por indicar. Quando envia o formulário, o navegador contacta o Google reCAPTCHA para detetar subscrições automatizadas. Após a subscrição, recebe uma única mensagem de confirmação.
+Com o seu consentimento, a Brevo regista o seu endereço de correio eletrónico e o seu idioma, bem como o nome próprio, o apelido e a forma de tratamento que optar por indicar. Ao enviar uma mensagem ou subscrever a newsletter, o Cloudflare Turnstile trata o seu endereço IP e sinais técnicos do navegador para detetar envios automatizados. Após a subscrição, recebe uma única mensagem de confirmação.
 O formulário exige consentimento explícito. Antes de qualquer campanha, deve verificar-se na Brevo a conservação da prova do consentimento e da confirmação.
 Pode retirar o seu consentimento a qualquer momento através da ligação para cancelar a subscrição incluída nas mensagens enviadas ou escrevendo para: contact@levchin.fr
 ## Cookies e dados técnicos
@@ -643,7 +643,7 @@ LEVCHINはセンシティブなデータの収集を目的としていません�
 ## ニュースレター
 ニュースレターに登録すると、LEVCHINの活動、クリエーション、発表、予約注文、その他の重要なお知らせを受け取ることができます。
 登録は任意であり、利用者の同意に基づきます。
-お客様の同意に基づき、Brevoはメールアドレスと言語、および任意で入力された姓、名、敬称を記録します。フォームを送信すると、ブラウザーは自動登録を検出するためにGoogle reCAPTCHAに接続します。登録後、登録を確認するメールが1通送信されます。
+お客様の同意に基づき、Brevoはメールアドレスと言語、および任意で入力された姓、名、敬称を記録します。お問い合わせやニュースレターの登録時には、自動送信を検知するため、Cloudflare Turnstile が IP アドレスとブラウザーの技術情報を処理します。登録後、登録を確認するメールが1通送信されます。
 フォームでは明示的な同意を求めます。配信を行う前に、同意の証拠および登録確認の記録がBrevoに保存されていることを確認する必要があります。
 送信されたメール内の配信停止リンク、または次のアドレスへのご連絡により、いつでも同意を撤回できます：contact@levchin.fr
 ## Cookieと技術データ
@@ -712,7 +712,7 @@ OVHcloud는 웹사이트 호스팅, 도메인 및 이메일 서비스를 제공�
 ## 뉴스레터
 뉴스레터를 구독하면 LEVCHIN의 활동, 창작물, 출시, 사전 주문 및 주요 소식을 받아 보실 수 있습니다.
 구독은 자발적이며 이용자의 동의에 근거합니다.
-귀하의 동의에 따라 Brevo는 이메일 주소와 언어, 그리고 선택하여 입력한 성, 이름 및 호칭을 기록합니다. 양식을 제출하면 브라우저는 자동화된 구독을 감지하기 위해 Google reCAPTCHA에 연결합니다. 구독 후에는 구독을 확인하는 이메일 한 통이 발송됩니다.
+귀하의 동의에 따라 Brevo는 이메일 주소와 언어, 그리고 선택하여 입력한 성, 이름 및 호칭을 기록합니다. 문의 메시지를 보내거나 뉴스레터를 구독할 때 Cloudflare Turnstile은 자동 제출을 감지하기 위해 IP 주소와 브라우저의 기술 정보를 처리합니다. 구독 후에는 구독을 확인하는 이메일 한 통이 발송됩니다.
 양식에는 명시적인 동의가 필요합니다. 캠페인을 진행하기 전에 동의 증빙과 확인 기록이 Brevo에 보관되는지 확인해야 합니다.
 발송된 이메일에 포함된 구독 취소 링크를 이용하거나 다음 주소로 연락하여 언제든지 동의를 철회할 수 있습니다: contact@levchin.fr
 ## 쿠키 및 기술 정보
@@ -781,7 +781,7 @@ OVHcloud 提供网站托管、域名和电子邮件服务。Brevo 处理联系�
 ## 电子通讯
 订阅电子通讯后，您可收到有关 LEVCHIN 发展、作品、新品发布、预订及重要事项的信息。
 订阅出于自愿，并以用户同意为依据。
-经您同意，Brevo 会记录您的邮箱地址和语言，以及您自愿填写的姓、名和称谓。提交表单时，浏览器会连接 Google reCAPTCHA，以识别自动化订阅。订阅后，您会收到一封订阅确认邮件。
+经您同意，Brevo 会记录您的邮箱地址和语言，以及您自愿填写的姓、名和称谓。当您发送留言或订阅电子通讯时，Cloudflare Turnstile 会处理您的 IP 地址及浏览器技术信息，以识别自动提交的请求。订阅后，您会收到一封订阅确认邮件。
 表单要求用户明确同意。开展任何邮件活动前，均须在 Brevo 中核实同意证明和确认记录的保存情况。
 您可随时通过已发送邮件中的取消订阅链接撤回同意，或发送邮件至：contact@levchin.fr
 ## Cookie 与技术数据
@@ -825,7 +825,7 @@ function getPrivacyUpdatedText(language) {
 }
 
 function renderLegalParagraph(paragraph, index = -1) {
-  const escaped = escapeHTML(paragraph);
+  const escaped = escapeHTML(paragraph).replace("Cloudflare Turnstile", '<a href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare Turnstile</a>');
 
   if (index === 0 && paragraph === getPrivacyUpdatedText(document.documentElement.lang)) {
     return `<p class="legal-updated">${escaped}</p>`;

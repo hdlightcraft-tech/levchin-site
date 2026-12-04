@@ -13,12 +13,18 @@ await detail.fill('Private draft');
 await subject.selectOption('press');
 if (await detail.isVisible() || await detail.inputValue()) throw Error('Inactive subject retained');
 let submittedSubjects = [];
-await p.route('https://*.sibforms.com/**', async route => {
-  const request = route.request();
-  const data = await new Response(request.postDataBuffer(), {
-    headers: {'Content-Type': request.headers()['content-type']}
-  }).formData();
-  submittedSubjects = data.getAll('CONTACT_SUBJECT');
+await p.route('**/api/widget.php', route => route.fulfill({json:{contact:'mock',newsletter:'mock'}}));
+await p.route('**/form-security.js*', async route => {
+  const script=fs.readFileSync(path.join(root,'form-security.js'),'utf8');
+  await route.fulfill({contentType:'application/javascript',body:"window.turnstile={render:(el,o)=>{el.options=o;return 'mock'},execute:el=>el.options.callback('synthetic'),remove:()=>{}};"+script});
+});
+await p.reload();
+await p.locator('#contact-email').fill('audit@example.invalid');
+await p.locator('#contact-lastname').fill('Audit');
+await p.locator('#contact-message').fill('Local test');
+await subject.selectOption('press');
+await p.route('**/api/forms.php', async route => {
+  submittedSubjects = [route.request().postDataJSON().CONTACT_SUBJECT];
   await route.fulfill({contentType:'application/json',body:'{"success":true}'});
 });
 await submitContact.click();
@@ -46,4 +52,26 @@ for (const lang of ['fr','en','es','de','it','pt','ja','ko','zh']) {
     if (layout[0] !== 1 || layout[1] > 1) throw Error('Confirmation layout '+lang+' '+width+' '+layout);
   }
 }
-await p.goto(base+'/en/');await p.locator('#letter-open').click();await p.locator('#newsletter-email').fill('audit@example.invalid');await p.locator('#newsletter-consent').check();await p.locator('#newsletter-form [name="g-recaptcha-response"]').evaluate(e=>e.value='LOCAL_TEST_TOKEN');await p.locator('#newsletter-form').evaluate(e=>e.requestSubmit());await p.locator('#receipt-title').waitFor({state:'visible'});await p.goto(base+'/newsletter-confirmation.html?lang=ja');await p.waitForURL('**/ja/#newsletter');fs.mkdirSync(path.join(root,'tools/screenshots'),{recursive:true});for(const [url,width,name] of [['/histoire.html',1366,'histoire-fr-desktop'],['/ja/histoire.html',390,'histoire-ja-mobile'],['/de/contact.html',390,'contact-de-mobile']]){await p.setViewportSize({width,height:900});await p.goto(base+url);await p.screenshot({path:path.join(root,'tools/screenshots',name+'.png'),fullPage:true});}await context.close();results.push({interactions:'PASS: storage denied, reduced motion, modal open/Escape, language URL, confirmation route, contact validation and mocked success, newsletter mocked success'});fs.writeFileSync(path.join(root,'i18n/test-results.json'),JSON.stringify(results,null,2));console.log(JSON.stringify(results.filter(r=>r.failures?.length||r.errors?.length),null,2));console.log('Checked '+results.filter(r=>r.file).length+' page contexts across five widths');}finally{await browser.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1});
+await p.goto(base+'/en/');await p.locator('#letter-open').click();await p.locator('#newsletter-email').fill('audit@example.invalid');await p.locator('#newsletter-consent').check();await p.locator('#newsletter-form').evaluate(e=>e.requestSubmit());await p.getByText('Check your inbox to confirm your subscription.').waitFor();for (const language of [...new Set(inventory.map(item => item.language))]) {
+  const prefix = language === 'fr' ? '' : '/' + language;
+  await p.goto(base + prefix + '/');
+  await p.locator('#letter-open').click();
+  await p.locator('#newsletter-email').fill('trial@example.invalid');
+  await p.locator('#newsletter-consent').check();
+  const response = p.waitForResponse('**/api/forms.php');
+  await p.locator('#newsletter-form').evaluate(form => form.requestSubmit());
+  const payload = (await response).request().postDataJSON();
+  if (payload.action !== 'newsletter' || payload.language !== language || payload.OPT_IN !== '1' || !payload.token) throw Error('Newsletter data '+language);
+  await p.waitForFunction(() => !document.querySelector('#newsletter-form').hasAttribute('aria-busy'));
+  if (!await p.locator('#newsletter-status').isVisible() || await p.locator('#letter-receipt').isVisible()) throw Error('DOI status '+language);
+}
+await p.route('**/api/forms.php', r => r.fulfill({status:503,json:{success:false}}));
+await p.goto(base+'/contact');
+await p.locator('#contact-email').fill('audit@example.invalid');
+await p.locator('#contact-lastname').fill('Audit');
+await p.locator('#contact-message').fill('Service temporarily unavailable');
+await subject.selectOption('press');
+await submitContact.click();
+await p.getByText('Votre envoi n’a pas pu être confirmé. Réessayez dans un instant.').waitFor();
+if (!await submitContact.isEnabled()) throw Error('Retry button unavailable');
+await p.goto(base+'/newsletter-confirmation.html?lang=ja');await p.waitForURL('**/ja/#newsletter');fs.mkdirSync(path.join(root,'tools/screenshots'),{recursive:true});for(const [url,width,name] of [['/histoire.html',1366,'histoire-fr-desktop'],['/ja/histoire.html',390,'histoire-ja-mobile'],['/de/contact.html',390,'contact-de-mobile']]){await p.setViewportSize({width,height:900});await p.goto(base+url);await p.screenshot({path:path.join(root,'tools/screenshots',name+'.png'),fullPage:true});}await context.close();results.push({interactions:'PASS: storage denied, reduced motion, modal open/Escape, language URL, confirmation route, contact validation and mocked success, newsletter mocked success'});fs.writeFileSync(path.join(root,'i18n/test-results.json'),JSON.stringify(results,null,2));const failed=results.filter(r=>r.failures?.length||r.errors?.length);console.log(JSON.stringify(failed,null,2));if(failed.length)process.exitCode=1;console.log('Checked '+results.filter(r=>r.file).length+' page contexts across five widths');}finally{await browser.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1});

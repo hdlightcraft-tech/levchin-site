@@ -42,7 +42,7 @@
 
           <p class="contact-intro" data-fr="Pour toute demande, renseignement ou collaboration, la maison vous répond." data-en="The house is here to respond to enquiries, requests for information and collaboration proposals." data-es="La casa está a su disposición para atender sus consultas, solicitudes de información y propuestas de colaboración." data-it="La maison è a sua disposizione per richieste, informazioni e proposte di collaborazione." data-ja="ご依頼、ご質問、コラボレーションについて、メゾンよりご返信いたします。" data-zh="关于任何咨询、信息或合作需求，品牌都会给予回复。" data-de="Die Maison beantwortet gerne Ihre Fragen und Anfragen zu einer möglichen Zusammenarbeit." data-ko="궁금한 점이나 협업 제안을 보내 주시면 메종에서 답변드리겠습니다." data-pt="A casa está à sua disposição para responder a pedidos de informação e propostas de colaboração.">The house is here to respond to enquiries, requests for information and collaboration proposals.</p>
 
-          <form class="contact-form contact-form-refined" action="https://e0aa3ed8.sibforms.com/serve/MUIFANmTQLsj13V8naRnlqKWiOXXZ1mzjYCIPPvAT-oBZrQXActQMHIpmYbzJecBP38as6apAfvX64ja2CIupnup-PTrvC7UlJ6jnB9OFVRMDfZhN1Tvtiq-FSGA0zVhWN1vgZ6f5diZW3F2IRK1RTCMFaI1g--FmUHfGv3VXPl9OP4qOm4hG3EhgAp6U-tXWmudlQT6wQ8pLU7a" method="post" data-contact-form="">
+          <form class="contact-form contact-form-refined" action="/api/forms.php" method="post" data-contact-form="">
             <p class="contact-required-note" data-fr="* Champs obligatoires" data-en="* Required fields" data-es="* Campos obligatorios" data-it="* Campi obbligatori" data-ja="* 必須項目" data-zh="* 必填项" data-de="* Pflichtfelder" data-ko="* 필수 항목" data-pt="* Campos obrigatórios">* Required fields</p>
 
               <div class="field-group">
@@ -87,7 +87,7 @@
               <label for="contact-message">
                 <span data-fr="Message *" data-en="Message *" data-es="Mensaje *" data-it="Messaggio *" data-ja="メッセージ *" data-zh="留言 *" data-de="Nachricht *" data-ko="메시지 *" data-pt="Mensagem *">Message *</span>
               </label>
-              <textarea id="contact-message" name="CONTACT_MESSAGE" rows="8" maxlength="500" data-required-field="" data-field-name="message" data-fr-placeholder="Tapez votre message ici..." data-en-placeholder="Type your message here..." data-es-placeholder="Escriba su mensaje aquí..." data-it-placeholder="Scriva qui il suo messaggio…" data-ja-placeholder="ここにメッセージを入力してください..." data-zh-placeholder="请在此输入您的留言..." data-de-placeholder="Schreiben Sie hier Ihre Nachricht..." data-ko-placeholder="여기에 메시지를 입력해 주세요..." data-pt-placeholder="Escreva a sua mensagem aqui..." placeholder="Type your message here..." aria-describedby="message-error message-meta"></textarea>
+              <input type="text" hidden name="email_address_check" tabindex="-1" autocomplete="off"><textarea id="contact-message" name="CONTACT_MESSAGE" rows="8" maxlength="500" data-required-field="" data-field-name="message" data-fr-placeholder="Tapez votre message ici..." data-en-placeholder="Type your message here..." data-es-placeholder="Escriba su mensaje aquí..." data-it-placeholder="Scriva qui il suo messaggio…" data-ja-placeholder="ここにメッセージを入力してください..." data-zh-placeholder="请在此输入您的留言..." data-de-placeholder="Schreiben Sie hier Ihre Nachricht..." data-ko-placeholder="여기에 메시지를 입력해 주세요..." data-pt-placeholder="Escreva a sua mensagem aqui..." placeholder="Type your message here..." aria-describedby="message-error message-meta"></textarea>
               <div class="message-meta">
                 <p id="message-meta" class="message-limit" data-fr="500 caractères maximum" data-en="500 characters maximum" data-es="Máximo de 500 caracteres" data-it="Massimo 500 caratteri" data-ja="最大500文字" data-zh="最多 500 个字符" data-de="Maximal 500 Zeichen" data-ko="최대 500자" data-pt="Máximo de 500 caracteres">500 characters maximum</p>
                 <span class="message-count" data-message-count="">0 / 500</span>
@@ -165,8 +165,8 @@
         <span class="coming-soon-close" aria-hidden="true">✕</span>
       </div>
 
-      <script src="/site-config.js"></script>
-      <script src="/script.js?v=layout-reflow-1"></script>
+      <script src="/form-security.js?v=1"></script>
+      <script src="/script.js?v=forms-1"></script>
     </div>
   
 
