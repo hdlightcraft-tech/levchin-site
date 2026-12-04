@@ -41,6 +41,7 @@
   font: 400 var(--maison-copy-size)/1.85 var(--font-main);
 }
 .maison-article h1 {
+  overflow-wrap: anywhere;
   max-width: none;
   width: 100%;
   letter-spacing: 0;
@@ -57,7 +58,7 @@
   -webkit-hyphens: none;
   hyphens: none;
   word-break: normal;
-  overflow-wrap: normal;
+  overflow-wrap: anywhere;
 }
 .maison-article strong { font-weight: inherit; }
 .maison-article p + p, .maison-article > div + div { margin-block-start: 1.5em; }

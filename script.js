@@ -1268,6 +1268,12 @@ if (contactForm) {
   toggle.addEventListener("click", () => {
     toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
   });
+  toggle.addEventListener("keydown", event => {
+    if (event.key === "Tab" && !event.shiftKey && toggle.getAttribute("aria-expanded") === "true") {
+      event.preventDefault();
+      nav.querySelector("a")?.focus();
+    }
+  });
   document.addEventListener("click", event => {
     if (!toggle.contains(event.target)) close();
   });
@@ -1280,10 +1286,38 @@ if (contactForm) {
   document.addEventListener("focusin", event => {
     if (event.target !== toggle && !nav.contains(event.target)) close();
   });
-  window.matchMedia("(max-width: 60em)").addEventListener("change", ({ matches }) => {
+  const header = toggle.closest(".site-header");
+  const brand = header.querySelector(".brand");
+  const compactWidth = window.matchMedia("(max-width: 60em)");
+  function fitMenu() {
     const focused = document.activeElement;
-    close();
-    if (matches && nav.contains(focused)) toggle.focus();
-    if (!matches && focused === toggle) nav.querySelector("a")?.focus();
-  });
+    const wasCompact = header.hasAttribute("data-compact-nav");
+    // Measure the full row using its desktop styles, including translated labels.
+    let compact = compactWidth.matches;
+    if (!compact) {
+      header.removeAttribute("data-compact-nav");
+      const style = getComputedStyle(header);
+      const available = header.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      const gap = parseFloat(getComputedStyle(nav).columnGap) || 0;
+      const links = Array.from(nav.children);
+      const linksWidth = links.reduce((sum, link) => sum + link.getBoundingClientRect().width, 0);
+      compact = brand.offsetWidth + Math.max(nav.offsetWidth, linksWidth + gap * (links.length - 1)) + 16 > available;
+    }
+    header.toggleAttribute("data-compact-nav", compact);
+    if (compact !== wasCompact) {
+      close();
+      if (compact && nav.contains(focused)) toggle.focus();
+      if (!compact && focused === toggle) nav.querySelector("a")?.focus();
+    }
+    const clearance = compact && toggle.getAttribute("aria-expanded") === "true"
+      ? Math.ceil(nav.getBoundingClientRect().bottom - header.getBoundingClientRect().top + 16) : 0;
+    header.parentElement.style.setProperty("--menu-clearance", clearance + "px");
+  }
+  fitMenu();
+  const observer = new ResizeObserver(fitMenu);
+  for (const element of [header, brand, ...nav.children]) observer.observe(element);
+  new MutationObserver(fitMenu).observe(toggle, {attributes: true, attributeFilter: ["aria-expanded"]});
+  document.addEventListener("levchin:languagechange", fitMenu);
+  compactWidth.addEventListener("change", fitMenu);
+  document.fonts?.ready.then(fitMenu);
 })();
